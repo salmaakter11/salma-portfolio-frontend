@@ -1,13 +1,12 @@
+import React from "react";
+import Project from "@/pages/Project";
 
-import React from 'react'
-import About from '@/pages/pages/About';
+const Page = () => {
+    return (
+        <>
+            <Project />
+        </>
+    );
+};
 
-const page = () => {
-  return (
-    <>
-      <About/>
-    </>
-  )
-}
-
-export default page
+export default Page;

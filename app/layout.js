@@ -31,9 +31,7 @@ export default function RootLayout({ children }) {
             </head>
 
             <body>
-                <Layout>
-                    {children}
-                </Layout>
+                <Layout>{children}</Layout>
 
                 <Script
                     src="/assets/js/jquery-3.5.1.min.js"
